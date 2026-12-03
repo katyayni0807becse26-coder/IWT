@@ -1,0 +1,37 @@
+<!-- ===== index.html ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>My College Website</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header><h1>My College Website</h1>
+ <p>Hosted on GitHub Pages</p></header>
+ <main>
+ <h2>About</h2>
+ <p>This static website was built with HTML5 and CSS3 and deployed
+ using GitHub Pages.</p>
+ <img src="images/campus.jpg" alt="College campus">
+ </main>
+ <footer>&copy; 2026 Chitkara University</footer>
+</body>
+</html>
+/* ===== style.css ===== */
+body { font-family: Arial, sans-serif; margin: 0; }
+header { background: #1a3c6e; color: #fff; text-align: center;
+ padding: 20px; }
+main { max-width: 700px; margin: 20px auto; padding: 0 15px; }
+main img { width: 100%; border-radius: 6px; }
+footer { background: #eee; text-align: center; padding: 10px; }
+# ===== Git commands =====
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/<username>/college-site.git
+git push -u origin main
+# GitHub: Repository > Settings > Pages > Source: main branch (root) > Save
+# Live site: https://<username>.github.io/college-site/
